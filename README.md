@@ -10,6 +10,7 @@
 | 프로젝트 | 소개 | 역할 | 플레이 |
 |---|---|---|---|
 | [헌팅쉐프](HuntingChef/) | 사냥꾼 요리사가 음식 몬스터를 잡는 횡스크롤 액션 플랫포머 (팀 프로젝트, Unity) | 팀장 · 기획 · 아트 · 시스템 프로그래밍 | [Windows 빌드 받기](https://github.com/paullim0411/portfolio/releases/tag/v1.0) |
+| [던전 아키텍트](DungeonArchitect/) | 던전을 직접 구성하고 싸우는 턴제 던전 RPG 프로토타입 (1인 개발, HTML/JavaScript) | 기획 · 밸런스 · 구현 | [브라우저에서 플레이](https://paullim0411.github.io/portfolio/DungeonArchitect/) |
 
 ## 연락처
 
